@@ -1,0 +1,144 @@
+body {
+    font-family: JetBrains mono;
+    background-color: #151B2B;
+    color: #D8D8D8;
+    margin: 0;
+}
+
+
+/* youtube, instagram e linkedin */
+#nav-bar {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    list-style: none;
+}
+
+#nav-bar-header {
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.links {
+    text-decoration: none;
+    color: #D8D8D8;
+}
+
+.links:hover {
+    text-decoration: underline;
+}
+
+
+/* olá meu nome é, e email */
+#sct2 {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 600px;
+}
+
+#sct2 h1, h4, p {
+    margin: 0;
+}
+
+#sct2 h4 {
+    margin-bottom: 12px;
+}
+
+#sct2 h1 {
+    font-size: 40px;
+    margin-bottom: 16px;
+}
+
+#sct2 p {
+    margin-bottom: 80px;
+    letter-spacing: 1px;
+    line-height: 1.7;
+}
+
+#mailbox {
+    text-decoration: none;
+    color: black;
+    background-color: #e9e8e8;
+    padding: 13px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 7px;
+}
+
+
+/*Sobre mim */
+#sct3 {
+    display: flex;
+    padding: 0 5vw;
+    padding-bottom: 10ch;
+}
+
+#sct3-text {
+    padding: 0 5vw;
+    line-height: 1.95;
+}
+
+.highlight {
+    color: #c78812;
+}
+
+img {
+    width: 250px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+
+/*Minha experiência */
+#myexp {
+    padding: 0 10vw;
+    padding-bottom: 25px;
+}
+.experiencia {
+    display: flex;
+    padding: 0 5vw;
+}
+
+#opclist {
+    list-style: none;
+    line-height: 50px;
+}
+
+.opc {
+    text-decoration: none;
+    color: #e9e8e8;
+    padding: 0 3vw;
+    padding-right: 30px;
+}
+
+.opc:hover {
+    color: #c78812;
+}
+
+.textjob {
+    font-size: 14px;
+    line-height: 30px;
+    padding: 0 1vw;
+    list-style: "▸";
+    max-width: 600px;
+}
+
+
+
+
+/* Footer */
+#sct5 {
+    font-size: 13px;
+    padding-top: 100px;
+    padding-bottom: 40px;
+    color: #858585;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
